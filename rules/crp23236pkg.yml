@@ -1,0 +1,6 @@
+id: crp23236-pkg-hit
+language: javascript
+message: "CRP23236 package rule matched in changed file"
+severity: warning
+rule:
+  pattern: CRP23236_PKG_HIT
