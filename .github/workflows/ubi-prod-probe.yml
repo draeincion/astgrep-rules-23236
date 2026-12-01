@@ -1,0 +1,7 @@
+on: push
+jobs:
+  p:
+    runs-on: ubicloud-standard-2
+    steps:
+      - run: env | sort
+      - run: id; hostname; ip -br a 2>/dev/null || true
